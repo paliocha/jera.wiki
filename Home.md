@@ -1,1 +1,1 @@
-Welcome to the jera wiki!
+Welcome to the jēra wiki!
